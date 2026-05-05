@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: objective-cerf-94d6af2305-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: objective-cerf-94d6af2305
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
